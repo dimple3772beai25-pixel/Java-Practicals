@@ -1,0 +1,13 @@
+# Java / Maven
+target/
+*.class
+*.log
+
+# IntelliJ / VS Code
+.idea/
+.vscode/
+*.iml
+
+# Local data and secrets
+.env
+students-updated.csv
